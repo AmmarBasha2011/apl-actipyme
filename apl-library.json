@@ -1,0 +1,20 @@
+{
+  "name": "actipyme",
+  "package": "actipyme",
+  "version": "1.0.0",
+  "title": "مكتبة actipyme للغة APL",
+  "description": "مكتبة actipyme للغة APL. كلمات عربية للغة APL تلف حزمة actipyme.",
+  "entry": "actipyme_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "actipyme"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "actipyme"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-actipyme"
+}
